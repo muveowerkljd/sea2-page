@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>See, Act, Adapt | Abstract Page</title>
+  <meta name="description" content="Abstract page for Sea2: active perception for unsupervised cross-domain visual adaptation.">
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 40px;
+    }
+
+    .venue {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      background: #e8f0ff;
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: 40px;
+      line-height: 1.15;
+    }
+
+    .authors,
+    .affiliation {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .authors {
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      margin: 36px 0 18px;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .abstract {
+      font-size: 18px;
+      line-height: 1.9;
+      color: #374151;
+      text-align: justify;
+    }
+
+    .links {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .btn.secondary {
+      background: #111827;
+    }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 24px 14px 40px; }
+      .card { padding: 24px 20px; border-radius: 16px; }
+      h1 { font-size: 28px; }
+      .authors, .affiliation, .abstract { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div style="text-align:center;">
+        <div class="venue">ICML 2026</div>
+        <h1>See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent</h1>
+        <div class="authors">Tianci Tang, Tielong Cai, Hongwei Wang, Gaoang Wang</div>
+        <div class="affiliation">Zhejiang University, China</div>
+      </div>
+
+      <h2 class="section-title">Abstract</h2>
+      <div class="abstract">
+        Pre-trained perception models excel in generic image domains but degrade significantly in novel environments like indoor scenes. The conventional remedy is fine-tuning on downstream data which incurs catastrophic forgetting of prior knowledge and demands costly, scene-specific annotations. We propose a paradigm shift through Sea<sup>2</sup>: rather than adapting the perception modules themselves, we adapt how they are deployed through an intelligent pose-control agent. Sea<sup>2</sup> keeps all perception modules frozen, requiring no downstream labels during training, and uses only scalar perceptual feedback to navigate the agent toward informative viewpoints.
+        <br><br>
+        Specially, we transform a vision-language model into a low-level pose controller through a two-stage training pipeline: first fine-tuning it on rule-based exploration trajectories that systematically probe indoor scenes, and then refining the policy via unsupervised reinforcement learning that constructs rewards from the perception module's outputs and confidence. Unlike prior active perception methods that couple exploration with specific models or collect data for retraining them, Sea<sup>2</sup> directly leverages off-the-shelf perception models for various tasks without the need for retraining. We conduct experiments on three visual perception tasks, including visual grounding, segmentation and 3D box estimation, with performance improvements of 13.54%, 15.92% and 27.68% respectively on ReplicaCAD.
+      </div>
+
+      <div class="links">
+        <a class="btn" href="../docs/" target="_blank">Full Version</a>
+        <a class="btn secondary" href="../main.pdf" target="_blank">Paper PDF</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
